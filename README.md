@@ -1,6 +1,6 @@
 # 💫 Hey Coding World! It's TalhaIqbal
 
-I'm currently working as a fullstack developer...
+I'm currently working as a Fullstack Developer & an AI Engineer...
 
 ## 🌐 Socials:
 
